@@ -7,7 +7,8 @@
     "description": "3D视觉与调研报告",
     "url": "https://www.deck.gallery/3d-skills-report-by/",
     "status": "参考",
-    "note": "三维视觉、研究叙事"
+    "note": "三维视觉、研究叙事",
+    "module": "styles"
   },
   {
     "id": "R002",
@@ -17,7 +18,8 @@
     "description": "品牌与责任报告",
     "url": "https://www.deck.gallery/accept-proceed-impact-2022/",
     "status": "参考",
-    "note": "企业报告、品牌视觉"
+    "note": "企业报告、品牌视觉",
+    "module": "styles"
   },
   {
     "id": "R003",
@@ -27,7 +29,8 @@
     "description": "消费趋势与研究叙事",
     "url": "https://www.deck.gallery/accenture-life-trends-2024/slide/1-life-trends-2025/",
     "status": "参考",
-    "note": "趋势洞察、章节设计"
+    "note": "趋势洞察、章节设计",
+    "module": "styles"
   },
   {
     "id": "R004",
@@ -37,7 +40,8 @@
     "description": "产品展示与信息组件",
     "url": "https://www.deck.gallery/apple-event-product-summary-2023/",
     "status": "参考",
-    "note": "产品发布、模块构图"
+    "note": "产品发布、模块构图",
+    "module": "styles"
   },
   {
     "id": "R005",
@@ -47,7 +51,8 @@
     "description": "科学研究演示的设计方法",
     "url": "https://catalyst.harvard.edu/writing-communication-center/visualize-science/slides/",
     "status": "参考",
-    "note": "研究框架、论点与证据"
+    "note": "研究框架、论点与证据",
+    "module": "principles"
   },
   {
     "id": "R006",
@@ -57,7 +62,8 @@
     "description": "连续平滑切换示例",
     "url": "https://slidesgo.com/theme/consulting-with-morph-transition",
     "status": "原站",
-    "note": "免费版本需保留署名页"
+    "note": "免费版本需保留署名页",
+    "module": "layout"
   },
   {
     "id": "T001",
@@ -67,7 +73,8 @@
     "description": "生成波浪、渐变与几何背景",
     "url": "https://haikei.app/",
     "status": "原站",
-    "note": "导出SVG/PNG；再分发前查条款"
+    "note": "导出SVG/PNG；再分发前查条款",
+    "module": "assets"
   },
   {
     "id": "T002",
@@ -77,7 +84,8 @@
     "description": "自由组合的手绘人物",
     "url": "https://openpeeps.com/",
     "status": "开放",
-    "note": "CC0"
+    "note": "CC0",
+    "module": "assets"
   },
   {
     "id": "T003",
@@ -87,7 +95,8 @@
     "description": "可换色场景矢量插画",
     "url": "https://undraw.co/",
     "status": "原站",
-    "note": "允许设计用途，不复制素材库"
+    "note": "允许设计用途，不复制素材库",
+    "module": "assets"
   },
   {
     "id": "T004",
@@ -97,7 +106,8 @@
     "description": "一致的线性矢量图标",
     "url": "https://lucide.dev/icons/",
     "status": "开放",
-    "note": "ISC及部分MIT；保留许可"
+    "note": "ISC及部分MIT；保留许可",
+    "module": "assets"
   },
   {
     "id": "T005",
@@ -107,7 +117,8 @@
     "description": "图表选择与数据表达",
     "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
     "status": "原站",
-    "note": "有简体中文版；具体文件按许可使用"
+    "note": "有简体中文版；具体文件按许可使用",
+    "module": "assets"
   },
   {
     "id": "T006",
@@ -117,7 +128,8 @@
     "description": "艺术图片与馆藏",
     "url": "https://www.artic.edu/collection",
     "status": "原站",
-    "note": "仅选明确标为公共领域的作品"
+    "note": "仅选明确标为公共领域的作品",
+    "module": "assets"
   },
   {
     "id": "T007",
@@ -127,7 +139,8 @@
     "description": "对象命名与连续页匹配",
     "url": "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks",
     "status": "参考",
-    "note": "官方教程"
+    "note": "官方教程",
+    "module": "layout"
   },
   {
     "id": "T008",
@@ -137,7 +150,8 @@
     "description": "图表实现示例",
     "url": "https://github.com/ft-interactive/visual-vocabulary-templates",
     "status": "开放",
-    "note": "MIT；保留许可"
+    "note": "MIT；保留许可",
+    "module": "assets"
   },
   {
     "id": "A001",
@@ -148,7 +162,9 @@
     "url": "assets/A001.svg",
     "status": "原创",
     "note": "PDV v0.1 原创矢量示例；CC0",
-    "download": true
+    "download": true,
+    "module": "assets",
+    "preview": "assets/A001.svg"
   },
   {
     "id": "A002",
@@ -159,7 +175,9 @@
     "url": "assets/A002.svg",
     "status": "原创",
     "note": "PDV v0.1 原创矢量示例；CC0",
-    "download": true
+    "download": true,
+    "module": "assets",
+    "preview": "assets/A002.svg"
   },
   {
     "id": "A003",
@@ -170,7 +188,9 @@
     "url": "assets/A003.svg",
     "status": "原创",
     "note": "PDV v0.1 原创矢量示例；CC0",
-    "download": true
+    "download": true,
+    "module": "assets",
+    "preview": "assets/A003.svg"
   },
   {
     "id": "A004",
@@ -181,7 +201,9 @@
     "url": "assets/A004.svg",
     "status": "原创",
     "note": "PDV v0.1 原创矢量示例；CC0",
-    "download": true
+    "download": true,
+    "module": "assets",
+    "preview": "assets/A004.svg"
   },
   {
     "id": "A005",
@@ -192,7 +214,9 @@
     "url": "assets/A005.svg",
     "status": "原创",
     "note": "PDV v0.1 原创矢量示例；CC0",
-    "download": true
+    "download": true,
+    "module": "assets",
+    "preview": "assets/A005.svg"
   },
   {
     "id": "A006",
@@ -203,6 +227,367 @@
     "url": "assets/A006.svg",
     "status": "原创",
     "note": "PDV v0.1 原创矢量示例；CC0",
-    "download": true
+    "download": true,
+    "module": "assets",
+    "preview": "assets/A006.svg"
+  },
+  {
+    "id": "P001",
+    "module": "principles",
+    "category": "学术",
+    "title": "Assertion–Evidence",
+    "source": "Carnegie Mellon University",
+    "url": "https://www.cmu.edu/student-success/other-resources/resource-descriptions/powerpoint-design.html",
+    "description": "论点标题配视觉证据，适用于研究汇报",
+    "note": "把小标题改成可验证的发现；证据图优先于项目符号。",
+    "status": "原站"
+  },
+  {
+    "id": "P002",
+    "module": "principles",
+    "category": "叙事",
+    "title": "The Big Idea",
+    "source": "Duarte",
+    "url": "https://www.duarte.com/training/duarte-big-idea/",
+    "description": "以核心主张统领整套演示",
+    "note": "先明确受众与观点，再筛选证据及页面。",
+    "status": "原站"
+  },
+  {
+    "id": "P003",
+    "module": "principles",
+    "category": "构图",
+    "title": "Contrast",
+    "source": "Duarte",
+    "url": "https://www.duarte.com/blog/ultimate-guide-to-contrast/",
+    "description": "研究对比如何驱动视觉与叙事",
+    "note": "大小、明暗、疏密和叙事对比；非固定模板。",
+    "status": "原站"
+  },
+  {
+    "id": "P004",
+    "module": "principles",
+    "category": "设计",
+    "title": "Slide Design Principles",
+    "source": "OpenPresentation",
+    "url": "https://www.openpresentation.org/docs/reference/slide-design-principles",
+    "description": "网格、比例、层级与留白",
+    "note": "作为设计起点而非硬性数值。",
+    "status": "原站"
+  },
+  {
+    "id": "S001",
+    "module": "styles",
+    "category": "作品案例",
+    "title": "Pitch Gallery",
+    "source": "Pitch",
+    "url": "https://pitch.com/presentations",
+    "description": "精选真实演示文稿",
+    "note": "观察完整叙事节奏；只做原站索引。",
+    "status": "原站"
+  },
+  {
+    "id": "S002",
+    "module": "styles",
+    "category": "艺术 · Canva",
+    "title": "灰红字体排版作品集",
+    "source": "Canva",
+    "url": "https://www.canva.com/templates/EAGyp2wVVm0-gray-red-typography-creative-portfolio-presentation/",
+    "description": "14 页：创意作品集",
+    "note": "学习大字、对比与杂志式构图；原站编辑。",
+    "status": "原站"
+  },
+  {
+    "id": "S003",
+    "module": "styles",
+    "category": "艺术 · Canva",
+    "title": "米绿复古水彩作品集",
+    "source": "Canva",
+    "url": "https://www.canva.com/templates/EAGNORiaZVw-beige-green-vintage-watercolor-creative-portfolio-presentation/",
+    "description": "15 页：艺术、人文",
+    "note": "观察水彩材质与文字层次；原站编辑。",
+    "status": "原站"
+  },
+  {
+    "id": "S004",
+    "module": "styles",
+    "category": "商业 · Canva",
+    "title": "奶油色极简商业提案",
+    "source": "Canva",
+    "url": "https://www.canva.com/templates/EAFe6sQFEPU-cream-neutral-minimalist-new-business-pitch-deck-presentation/",
+    "description": "18 页：商业计划、品牌",
+    "note": "观察信息密度与留白；原站编辑。",
+    "status": "原站"
+  },
+  {
+    "id": "S005",
+    "module": "styles",
+    "category": "科技 · Canva",
+    "title": "深蓝渐变专业演示",
+    "source": "Canva",
+    "url": "https://www.canva.com/templates/EAG2HqgKuIM-dark-blue-gradient-modern-professional-presentation/",
+    "description": "16 页：科技与产品",
+    "note": "观察渐变与统一色调；原站编辑。",
+    "status": "原站"
+  },
+  {
+    "id": "S006",
+    "module": "styles",
+    "category": "人文 · Canva",
+    "title": "复古历史插画演示",
+    "source": "Canva",
+    "url": "https://www.canva.com/templates/EAHMLol56PM-brown-and-beige-vintage-illustrated-historical-project-presentation/",
+    "description": "10 页：历史文化",
+    "note": "观察插画与文本的融合；原站编辑。",
+    "status": "原站"
+  },
+  {
+    "id": "S007",
+    "module": "styles",
+    "category": "Canva",
+    "title": "Canva 模板总览",
+    "source": "Canva",
+    "url": "https://www.canva.com/presentations/templates/",
+    "description": "完整官方演示模板目录",
+    "note": "仅索引；免费与 Pro 以编辑器为准。",
+    "status": "原站"
+  },
+  {
+    "id": "L001",
+    "module": "layout",
+    "category": "平滑",
+    "title": "Morph 官方入门",
+    "source": "Microsoft",
+    "url": "https://support.microsoft.com/en-us/powerpoint/training/use-the-morph-transition-in-powerpoint",
+    "description": "复制页面并改变共同对象的位置、大小",
+    "note": "在后一页应用平滑切换。",
+    "status": "原站"
+  },
+  {
+    "id": "L002",
+    "module": "layout",
+    "category": "平滑",
+    "title": "Morph 对象命名进阶",
+    "source": "Microsoft",
+    "url": "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks",
+    "description": "使用 !! 前缀匹配对象",
+    "note": "相同对象应保持独立图层；不要烘焙为背景。",
+    "status": "原站"
+  },
+  {
+    "id": "E001",
+    "module": "engine",
+    "category": "PPTX",
+    "title": "PptxGenJS",
+    "source": "GitHub / gitbrent",
+    "url": "https://github.com/gitbrent/PptxGenJS",
+    "description": "生成原生文本、表格、形状、图片及图表",
+    "note": "先定视觉方案再编程生成；不让 API 限制审美。",
+    "status": "原站"
+  },
+  {
+    "id": "E002",
+    "module": "engine",
+    "category": "平滑",
+    "title": "Office Open XML Morph",
+    "source": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-us/openspecs/office_standards/ms-pptx/68d26d78-f7f5-47ab-835d-4e6c82ff39f0",
+    "description": "Morph 的 PPTX 扩展定义",
+    "note": "工程参考；不同 PowerPoint 版本需实测。",
+    "status": "原站"
+  },
+  {
+    "id": "V001",
+    "module": "review",
+    "category": "可访问性",
+    "title": "PowerPoint Accessibility Checker",
+    "source": "Microsoft",
+    "url": "https://support.microsoft.com/en-us/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities",
+    "description": "检查对比度、替代文本、阅读顺序",
+    "note": "与视觉审查并行，不替代美学判断。",
+    "status": "原站"
+  },
+  {
+    "id": "V002",
+    "module": "review",
+    "category": "学术",
+    "title": "Better Than Bullets Checklist",
+    "source": "Harvard Catalyst",
+    "url": "https://catalyst.harvard.edu/writing-communication-center/visualize-science/slides/",
+    "description": "用论点与证据审查研究页面",
+    "note": "原站提供核对表和模板。",
+    "status": "原站"
+  },
+  {
+    "id": "V003",
+    "module": "review",
+    "category": "图表",
+    "title": "Visual Vocabulary",
+    "source": "Financial Times",
+    "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
+    "description": "核对图表是否表达正确的数据关系",
+    "note": "避免无意义的三维图、错误尺度；按源站许可。",
+    "status": "原站"
+  },
+  {
+    "id": "A007",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler Icons",
+    "source": "Paweł Kuna",
+    "url": "https://github.com/tabler/tabler-icons",
+    "description": "成熟的 MIT 线性 SVG 图标库",
+    "note": "本库精选六个原文件，保留完整 MIT 许可。",
+    "status": "开放"
+  },
+  {
+    "id": "I001",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler / chart-bar",
+    "source": "Paweł Kuna · Tabler Icons",
+    "url": "assets/tabler/chart-bar.svg",
+    "preview": "assets/tabler/chart-bar.svg",
+    "description": "数据分析",
+    "note": "MIT；下载时同时保留 assets/tabler/LICENSE.txt",
+    "status": "开放素材",
+    "download": true,
+    "license": "MIT",
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/chart-bar.svg"
+  },
+  {
+    "id": "I002",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler / arrow-up-right",
+    "source": "Paweł Kuna · Tabler Icons",
+    "url": "assets/tabler/arrow-up-right.svg",
+    "preview": "assets/tabler/arrow-up-right.svg",
+    "description": "增长与方向",
+    "note": "MIT；下载时同时保留 assets/tabler/LICENSE.txt",
+    "status": "开放素材",
+    "download": true,
+    "license": "MIT",
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/arrow-up-right.svg"
+  },
+  {
+    "id": "I003",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler / building",
+    "source": "Paweł Kuna · Tabler Icons",
+    "url": "assets/tabler/building.svg",
+    "preview": "assets/tabler/building.svg",
+    "description": "企业与城市",
+    "note": "MIT；下载时同时保留 assets/tabler/LICENSE.txt",
+    "status": "开放素材",
+    "download": true,
+    "license": "MIT",
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/building.svg"
+  },
+  {
+    "id": "I004",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler / atom",
+    "source": "Paweł Kuna · Tabler Icons",
+    "url": "assets/tabler/atom.svg",
+    "preview": "assets/tabler/atom.svg",
+    "description": "科学研究",
+    "note": "MIT；下载时同时保留 assets/tabler/LICENSE.txt",
+    "status": "开放素材",
+    "download": true,
+    "license": "MIT",
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/atom.svg"
+  },
+  {
+    "id": "I005",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler / leaf",
+    "source": "Paweł Kuna · Tabler Icons",
+    "url": "assets/tabler/leaf.svg",
+    "preview": "assets/tabler/leaf.svg",
+    "description": "生态与 ESG",
+    "note": "MIT；下载时同时保留 assets/tabler/LICENSE.txt",
+    "status": "开放素材",
+    "download": true,
+    "license": "MIT",
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/leaf.svg"
+  },
+  {
+    "id": "I006",
+    "module": "assets",
+    "category": "图标",
+    "title": "Tabler / network",
+    "source": "Paweł Kuna · Tabler Icons",
+    "url": "assets/tabler/network.svg",
+    "preview": "assets/tabler/network.svg",
+    "description": "网络与连接",
+    "note": "MIT；下载时同时保留 assets/tabler/LICENSE.txt",
+    "status": "开放素材",
+    "download": true,
+    "license": "MIT",
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/network.svg"
+  },
+  {
+    "id": "L003",
+    "module": "layout",
+    "category": "艺术",
+    "title": "Editorial / 主图与留白",
+    "source": "PDV Original",
+    "url": "layouts/L003.svg",
+    "preview": "layouts/L003.svg",
+    "description": "大标题、局部主图和不对称留白；适合章节封面",
+    "note": "原创构图示意，CC0；不是成熟成品模板。",
+    "status": "原创示意",
+    "download": true,
+    "license": "CC0"
+  },
+  {
+    "id": "L004",
+    "module": "layout",
+    "category": "学术",
+    "title": "Evidence / 结论与证据",
+    "source": "PDV Original",
+    "url": "layouts/L004.svg",
+    "preview": "layouts/L004.svg",
+    "description": "一句研究结论配主图表；数据仅为构图示例",
+    "note": "原创构图示意，CC0；不是成熟成品模板。",
+    "status": "原创示意",
+    "download": true,
+    "license": "CC0"
+  },
+  {
+    "id": "L005",
+    "module": "layout",
+    "category": "商业",
+    "title": "Executive / 结论先行",
+    "source": "PDV Original",
+    "url": "layouts/L005.svg",
+    "preview": "layouts/L005.svg",
+    "description": "摘要式标题、主指标、对照趋势；数据为演示占位",
+    "note": "原创构图示意，CC0；不是成熟成品模板。",
+    "status": "原创示意",
+    "download": true,
+    "license": "CC0"
+  },
+  {
+    "id": "M001",
+    "module": "layout",
+    "category": "连续三页",
+    "title": "Future City / 引入 → 移动 → 展开",
+    "source": "PDV Original",
+    "url": "morph/M001.md",
+    "preview": "morph/M001-1.svg",
+    "frames": [
+      "morph/M001-1.svg",
+      "morph/M001-2.svg",
+      "morph/M001-3.svg"
+    ],
+    "description": "以球体作为连续视觉母题，三页构图变化。",
+    "note": "原创分镜；PowerPoint 中复制球体并命名 !!CoreOrb，后页设置平滑；目前只是 SVG 示意，不是可播放 PPTX。",
+    "status": "原创分镜",
+    "license": "CC0"
   }
 ]

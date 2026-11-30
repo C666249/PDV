@@ -1,1 +1,1 @@
-The six original SVG samples in assets/ are provided under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ . This does not apply to any linked third-party content.
+Original SVG samples assets/A001.svg–A006.svg, layouts/*.svg and morph/*.svg: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/ . Tabler icons under assets/tabler/ use the original MIT license in that directory. External references are not relicensed.

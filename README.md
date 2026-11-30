@@ -1,11 +1,16 @@
-# PDV — Presentation Design Vault v0.1
+# PDV · Presentation Design Vault v0.2
 
-中文 PPT 视觉设计资源库。静态站，无构建依赖。
+公开演示文稿视觉资源库。六模块、中文筛选、Canva 入口、开源图标、原创 SVG 构图和连续页示意。
 
-- index.html：搜索、筛选、来源跳转、原创 SVG 下载。
-- catalog.json：可供 Agent 读取的资源清单。
-- assets/：6 个原创 SVG 样例，按 CC0 1.0 提供。
+- [设计原则 / Design Principles](modules/principles/README.md)：内容、视觉层次、叙事、信息表达
+- [风格库 / Style Library](modules/styles/README.md)：艺术、学术、商业、科技、Canva
+- [视觉素材 / Visual Assets](modules/assets/README.md)：插画、图标、渐变、装饰
+- [构图与平滑 / Layout & Morph](modules/layout/README.md)：版式、连续页面、跨页对象
+- [工程实现 / PPT Engine](modules/engine/README.md)：可编辑对象、图层、PPTX
+- [视觉验收 / Visual Review](modules/review/README.md)：审美、信息、可编辑性、可访问性
 
-外部作品只链接，不复制作品图或付费内容；第三方素材按原作者许可使用，不能默认按 CC0 重新分发。原创 SVG 为初始设计资产，而非外部作品。
+## 收录规范
 
-部署：将全部文件上传到公共 GitHub 仓库，在 Settings → Pages 选择部署分支及根目录。
+外部设计只链接，未转载 Canva 模板或作品截图。原创 SVG 样例（assets/A001–A006、layouts/、morph/）使用 CC0 1.0；Tabler 原文件按 MIT，详见 assets/tabler/LICENSE.txt。原创示意尚未生成/验证可编辑 PPTX。
+
+新增资源：提交 GitHub Issue，写明原站链接、分类、推荐理由、许可；审核后更新 catalog.json 及对应模块。静态网站直接部署 main 根目录，无构建依赖。
