@@ -56,3 +56,7 @@ Search sink stays 440ms; settled hold shortened 100→30ms; horizontal growth st
 ## v0.4.6 · Faster search, unchanged motion shape
 
 Opening: 300ms sink, 30ms settled pause, 350ms horizontal growth (680ms total). Keep normalized near-critical spring response (.94 damping, existing omega values), geometry, progressive text/close appearance, reverse path and 1080ms closing time unchanged. GlassMatch-derived 760ms tab motion unchanged. This is timing-only tuning; no FMV registration yet. JS syntax checked; device visual validation pending.
+
+## v0.4.7 · User-selected diagonal overlap profile
+
+From the interactive diagonal lab: sink 250ms, growth 210ms starting at t=40ms (210ms overlap), both finish at t=250ms; reverse 420ms. Same normalized near-critical spring responses and progressive text/close. Field follows icon vertically while its width grows from the right; layout slot still grows with sink progress. Preserve history, focus timing, interruption behavior and 760ms tab. This profile is applied to PDV only; FMV's separate sequential default is unchanged. Timing/monotonicity and syntax checked; actual device collision/keyboard and visual behavior still need verification.
