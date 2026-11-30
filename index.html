@@ -42,7 +42,8 @@
 /* PDV 0.3.4: independent mobile drawer scroll + touch isolation */
 @media(max-width:800px){
 html.pdv-drawer-lock{overscroll-behavior:none;overflow:hidden}
-body.pdv-drawer-lock{position:fixed;left:0;right:0;width:100%;overflow:hidden;overscroll-behavior:none}
+body.pdv-drawer-lock{position:fixed;left:0;right:0;width:100%;padding-top:60px;overflow:hidden;overscroll-behavior:none}
+body.pdv-drawer-lock>header{position:fixed;top:0;left:0;right:0;width:100%}
 .shell aside,.shell.side-collapsed aside{top:60px;bottom:0;height:auto;max-height:calc(100dvh - 60px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;padding-bottom:max(24px,env(safe-area-inset-bottom))}
 .side-scrim{touch-action:none;overscroll-behavior:none}
 .shell main{touch-action:pan-y pinch-zoom}
@@ -174,12 +175,14 @@ function setDrawerLock(open){
     document.body.style.top=-drawerLock.y+"px";
     document.documentElement.classList.add("pdv-drawer-lock");
     document.body.classList.add("pdv-drawer-lock");
+    for(const state of activeReveals.values())if(!state.spatial&&state.animation.playState==="running"){state.drawerPaused=true;state.animation.pause()}
   }else if(!open&&drawerLock){
     const old=drawerLock;drawerLock=null;
     document.documentElement.classList.remove("pdv-drawer-lock");
     document.body.classList.remove("pdv-drawer-lock");
     document.body.style.top=old.top;document.body.style.overflow=old.overflow;
     window.scrollTo({top:old.y,behavior:"instant"});
+    for(const state of activeReveals.values())if(state.drawerPaused){state.drawerPaused=false;state.animation.play()}
   }
 }const allowed=new Set(["all","saved","repo",...modules.map(m=>m[0])]);function routeURL(s){const parts=[s.page];if(s.detail)parts.push("resource",s.detail);if(s.file)parts.push("file",encodeURIComponent(s.file));if(s.side)parts.push("menu");return "#/"+parts.join("/")}
 function initialState(){const raw=history.state;if(raw?.pdv&&allowed.has(raw.page))return raw;const parts=location.hash.replace(/^#\/?/,"").split("/");const p=allowed.has(parts[0])?parts[0]:"all";let file=null;if(parts[1]==="file"&&p==="repo"){try{file=decodeURIComponent(parts[2]||"")}catch{}}return {pdv:true,page:p,filter:"all",q:"",file,detail:parts[1]==="resource"&&catalog.some(x=>x.id===parts[2])?parts[2]:null,side:false,depth:0,scroll:0}}
