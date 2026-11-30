@@ -52,3 +52,7 @@ PDV-only trial. Reference: LunaxyMusic app/src/main/java/com/xingyu/music/ui/Spr
 ## v0.4.5 · Timing-only refinement
 
 Search sink stays 440ms; settled hold shortened 100→30ms; horizontal growth stays 700ms; total opening 1240→1170ms. Reverse remains 1080ms. GlassMatch-inspired tab translation, width and gel animation all extended 510→760ms without changing easing, geometry or keyframes. No changes to FMV repository; search remains a PDV experiment. JavaScript syntax checked, actual visual timing pending device review.
+
+## v0.4.6 · Faster search, unchanged motion shape
+
+Opening: 300ms sink, 30ms settled pause, 350ms horizontal growth (680ms total). Keep normalized near-critical spring response (.94 damping, existing omega values), geometry, progressive text/close appearance, reverse path and 1080ms closing time unchanged. GlassMatch-derived 760ms tab motion unchanged. This is timing-only tuning; no FMV registration yet. JS syntax checked; device visual validation pending.
