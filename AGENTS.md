@@ -1,0 +1,3 @@
+# PDV · Agent usage
+
+Read catalog.json first, select by module and resource ID, then read modules/<module>/README.md and actual asset files. Do not force any one style on other projects. Respect independent licenses; Canva and external works are links, not bundled copies. For editable PPTX, recreate native text and key shapes instead of flattening SVG slides. Preserve shared object identity for Morph. Validate final rendered PPTX before claiming compatibility or fidelity. Update catalog.json and rebuild the embedded catalog/snapshot in index.html when adding resources; keep unique IDs and source/license fields.

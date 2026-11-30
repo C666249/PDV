@@ -1,0 +1,236 @@
+{
+  "source": "948efe9dcc709e975a70862a037bc98bb25ab499",
+  "note": "发布快照；本次新增/修改文件尺寸未标注，线上支持实时刷新。",
+  "tree": [
+    {
+      "path": ".nojekyll",
+      "type": "blob",
+      "size": 0
+    },
+    {
+      "path": "AGENTS.md",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "assets",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "assets/A001.svg",
+      "type": "blob",
+      "size": 416
+    },
+    {
+      "path": "assets/A002.svg",
+      "type": "blob",
+      "size": 319
+    },
+    {
+      "path": "assets/A003.svg",
+      "type": "blob",
+      "size": 3829
+    },
+    {
+      "path": "assets/A004.svg",
+      "type": "blob",
+      "size": 461
+    },
+    {
+      "path": "assets/A005.svg",
+      "type": "blob",
+      "size": 405
+    },
+    {
+      "path": "assets/A006.svg",
+      "type": "blob",
+      "size": 524
+    },
+    {
+      "path": "assets/tabler",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "assets/tabler/arrow-up-right.svg",
+      "type": "blob",
+      "size": 430
+    },
+    {
+      "path": "assets/tabler/atom.svg",
+      "type": "blob",
+      "size": 714
+    },
+    {
+      "path": "assets/tabler/building.svg",
+      "type": "blob",
+      "size": 602
+    },
+    {
+      "path": "assets/tabler/chart-bar.svg",
+      "type": "blob",
+      "size": 694
+    },
+    {
+      "path": "assets/tabler/leaf.svg",
+      "type": "blob",
+      "size": 486
+    },
+    {
+      "path": "assets/tabler/LICENSE.txt",
+      "type": "blob",
+      "size": 1073
+    },
+    {
+      "path": "assets/tabler/network.svg",
+      "type": "blob",
+      "size": 684
+    },
+    {
+      "path": "catalog.json",
+      "type": "blob",
+      "size": 18922
+    },
+    {
+      "path": "docs",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "docs/FMV.md",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "index.html",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "layouts/L003.svg",
+      "type": "blob",
+      "size": 796
+    },
+    {
+      "path": "layouts/L004.svg",
+      "type": "blob",
+      "size": 1239
+    },
+    {
+      "path": "layouts/L005.svg",
+      "type": "blob",
+      "size": 1268
+    },
+    {
+      "path": "LICENSE-assets.txt",
+      "type": "blob",
+      "size": 274
+    },
+    {
+      "path": "modules",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/assets",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/assets/README.md",
+      "type": "blob",
+      "size": 2754
+    },
+    {
+      "path": "modules/engine",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/engine/README.md",
+      "type": "blob",
+      "size": 721
+    },
+    {
+      "path": "modules/layout",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/layout/README.md",
+      "type": "blob",
+      "size": 1853
+    },
+    {
+      "path": "modules/principles",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/principles/README.md",
+      "type": "blob",
+      "size": 1236
+    },
+    {
+      "path": "modules/review",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/review/README.md",
+      "type": "blob",
+      "size": 1091
+    },
+    {
+      "path": "modules/styles",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "modules/styles/README.md",
+      "type": "blob",
+      "size": 2305
+    },
+    {
+      "path": "morph",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "morph/M001-1.svg",
+      "type": "blob",
+      "size": 670
+    },
+    {
+      "path": "morph/M001-2.svg",
+      "type": "blob",
+      "size": 1077
+    },
+    {
+      "path": "morph/M001-3.svg",
+      "type": "blob",
+      "size": 1373
+    },
+    {
+      "path": "morph/M001.md",
+      "type": "blob",
+      "size": 501
+    },
+    {
+      "path": "README.md",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "repository-tree.json",
+      "type": "blob",
+      "size": null
+    }
+  ]
+}
