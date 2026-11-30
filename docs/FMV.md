@@ -9,3 +9,10 @@ Reference: https://github.com/C666249/FMV/tree/712d124a8ef895c6fbfc1c9e536b53d54
 - FMV-WEB-REVEAL-ONCE-001 inspired entry: staggered initial visible cards. Search is inline, not the complete search-sheet component.
 
 Reduced Motion supported. New Web adaptation; real-device frame-rate/visual QA not completed. FMV repository not modified.
+
+## v0.3.1 regression fix
+
+- Browser history: per-level page, filter, file, mobile drawer, detail; popstate restores prior route and scroll, explicit Back mirrors browser Back. Root permits browser exit.
+- Responsive sidebar: one state, hamburger / internal close / scrim / Escape / Back; desktop grid collapse, mobile drawer with inverse transition. No pointer interception when closed.
+- FMV-WEB-REVEAL-ONCE-001: IntersectionObserver checks actual viewport minus sticky header; threshold 10%, batch stagger capped 126ms; stable resource ID seen set, keyed card reconciliation. No replay for favorites, search, filtering or resize; offscreen nodes wait. Reduced motion and no-observer fallback remain usable.
+- JS syntax checked; real browser interaction/device matrix still pending.
