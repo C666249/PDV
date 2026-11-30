@@ -1,5 +1,101 @@
 [
   {
+    "id": "X001",
+    "module": "styles",
+    "category": "科技",
+    "title": "科技渐变封面",
+    "source": "slide-skill contributors",
+    "url": "layouts/slide-skill/X001.svg",
+    "preview": "layouts/slide-skill/X001.svg",
+    "description": "深色科技主题实际 SVG 页面；径向光晕与标题层级。",
+    "note": "MIT 授权的上游实际 SVG 设计示例，非 Apple/Canva 原作，不是本次实测的可编辑 PPTX。原始来源及许可证随仓库保留。",
+    "status": "真实开源页面",
+    "download": true,
+    "license": "MIT",
+    "license_path": "layouts/slide-skill/LICENSE.txt",
+    "source_url": "https://github.com/icgma/slide-skill/blob/bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d/examples/auto-render/dark-tech/slide_01.svg"
+  },
+  {
+    "id": "X002",
+    "module": "styles",
+    "category": "科技",
+    "title": "深色技术信息页",
+    "source": "slide-skill contributors",
+    "url": "layouts/slide-skill/X002.svg",
+    "preview": "layouts/slide-skill/X002.svg",
+    "description": "深色信息构图示例，查看原始文字与图形组织。",
+    "note": "MIT 授权的上游实际 SVG 设计示例，非 Apple/Canva 原作，不是本次实测的可编辑 PPTX。原始来源及许可证随仓库保留。",
+    "status": "真实开源页面",
+    "download": true,
+    "license": "MIT",
+    "license_path": "layouts/slide-skill/LICENSE.txt",
+    "source_url": "https://github.com/icgma/slide-skill/blob/bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d/examples/auto-render/dark-tech/slide_04.svg"
+  },
+  {
+    "id": "X003",
+    "module": "styles",
+    "category": "商业",
+    "title": "浅色商业封面",
+    "source": "slide-skill contributors",
+    "url": "layouts/slide-skill/X003.svg",
+    "preview": "layouts/slide-skill/X003.svg",
+    "description": "浅色企业主题的真实 SVG 页面。",
+    "note": "MIT 授权的上游实际 SVG 设计示例，非 Apple/Canva 原作，不是本次实测的可编辑 PPTX。原始来源及许可证随仓库保留。",
+    "status": "真实开源页面",
+    "download": true,
+    "license": "MIT",
+    "license_path": "layouts/slide-skill/LICENSE.txt",
+    "source_url": "https://github.com/icgma/slide-skill/blob/bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d/examples/auto-render/light-corporate/slide_01.svg"
+  },
+  {
+    "id": "X004",
+    "module": "styles",
+    "category": "商业",
+    "title": "浅色商业内容页",
+    "source": "slide-skill contributors",
+    "url": "layouts/slide-skill/X004.svg",
+    "preview": "layouts/slide-skill/X004.svg",
+    "description": "商业信息呈现页面，适合观察内容层级。",
+    "note": "MIT 授权的上游实际 SVG 设计示例，非 Apple/Canva 原作，不是本次实测的可编辑 PPTX。原始来源及许可证随仓库保留。",
+    "status": "真实开源页面",
+    "download": true,
+    "license": "MIT",
+    "license_path": "layouts/slide-skill/LICENSE.txt",
+    "source_url": "https://github.com/icgma/slide-skill/blob/bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d/examples/auto-render/light-corporate/slide_05.svg"
+  },
+  {
+    "id": "X005",
+    "module": "styles",
+    "category": "学术",
+    "title": "课程汇报封面",
+    "source": "slide-skill contributors",
+    "url": "layouts/slide-skill/X005.svg",
+    "preview": "layouts/slide-skill/X005.svg",
+    "description": "中文课程演示封面源图。",
+    "note": "MIT 授权的上游实际 SVG 设计示例，非 Apple/Canva 原作，不是本次实测的可编辑 PPTX。原始来源及许可证随仓库保留。",
+    "status": "真实开源页面",
+    "download": true,
+    "license": "MIT",
+    "license_path": "layouts/slide-skill/LICENSE.txt",
+    "source_url": "https://github.com/icgma/slide-skill/blob/bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d/examples/competitions/course-presentation/svg_output/slide_01.svg"
+  },
+  {
+    "id": "X006",
+    "module": "styles",
+    "category": "学术",
+    "title": "课程汇报内容页",
+    "source": "slide-skill contributors",
+    "url": "layouts/slide-skill/X006.svg",
+    "preview": "layouts/slide-skill/X006.svg",
+    "description": "中文课程演示内容源图，观察版式与信息组织。",
+    "note": "MIT 授权的上游实际 SVG 设计示例，非 Apple/Canva 原作，不是本次实测的可编辑 PPTX。原始来源及许可证随仓库保留。",
+    "status": "真实开源页面",
+    "download": true,
+    "license": "MIT",
+    "license_path": "layouts/slide-skill/LICENSE.txt",
+    "source_url": "https://github.com/icgma/slide-skill/blob/bf5c64265f4a9c6bc18f2274cf5520d7c8a6169d/examples/competitions/course-presentation/svg_output/slide_03.svg"
+  },
+  {
     "id": "R001",
     "category": "艺术",
     "title": "3D Skills Report",
@@ -453,7 +549,8 @@
     "status": "开放素材",
     "download": true,
     "license": "MIT",
-    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/chart-bar.svg"
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/chart-bar.svg",
+    "license_path": "assets/tabler/LICENSE.txt"
   },
   {
     "id": "I002",
@@ -468,7 +565,8 @@
     "status": "开放素材",
     "download": true,
     "license": "MIT",
-    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/arrow-up-right.svg"
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/arrow-up-right.svg",
+    "license_path": "assets/tabler/LICENSE.txt"
   },
   {
     "id": "I003",
@@ -483,7 +581,8 @@
     "status": "开放素材",
     "download": true,
     "license": "MIT",
-    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/building.svg"
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/building.svg",
+    "license_path": "assets/tabler/LICENSE.txt"
   },
   {
     "id": "I004",
@@ -498,7 +597,8 @@
     "status": "开放素材",
     "download": true,
     "license": "MIT",
-    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/atom.svg"
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/atom.svg",
+    "license_path": "assets/tabler/LICENSE.txt"
   },
   {
     "id": "I005",
@@ -513,7 +613,8 @@
     "status": "开放素材",
     "download": true,
     "license": "MIT",
-    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/leaf.svg"
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/leaf.svg",
+    "license_path": "assets/tabler/LICENSE.txt"
   },
   {
     "id": "I006",
@@ -528,7 +629,8 @@
     "status": "开放素材",
     "download": true,
     "license": "MIT",
-    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/network.svg"
+    "source_url": "https://github.com/tabler/tabler-icons/blob/main/icons/outline/network.svg",
+    "license_path": "assets/tabler/LICENSE.txt"
   },
   {
     "id": "L003",

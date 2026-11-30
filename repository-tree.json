@@ -1,6 +1,6 @@
 {
-  "source": "948efe9dcc709e975a70862a037bc98bb25ab499",
-  "note": "发布快照；本次新增/修改文件尺寸未标注，线上支持实时刷新。",
+  "source": "657b9a67f8608d10be928efe85a1b5cbd8c2a9b3",
+  "note": "发布快照；实时目录由 GitHub API 更新。",
   "tree": [
     {
       "path": ".nojekyll",
@@ -90,7 +90,7 @@
     {
       "path": "catalog.json",
       "type": "blob",
-      "size": 18922
+      "size": null
     },
     {
       "path": "docs",
@@ -128,9 +128,49 @@
       "size": 1268
     },
     {
+      "path": "layouts/slide-skill",
+      "type": "tree",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/LICENSE.txt",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/X001.svg",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/X002.svg",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/X003.svg",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/X004.svg",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/X005.svg",
+      "type": "blob",
+      "size": null
+    },
+    {
+      "path": "layouts/slide-skill/X006.svg",
+      "type": "blob",
+      "size": null
+    },
+    {
       "path": "LICENSE-assets.txt",
       "type": "blob",
-      "size": 274
+      "size": null
     },
     {
       "path": "modules",

@@ -28,3 +28,7 @@ The effective viewport is recalculated from visualViewport (fallback innerHeight
 ## v0.3.4 · Mobile drawer scroll isolation + swipe activation
 
 Mobile drawer locks the background document at its saved scroll offset (fixed body, root overflow hidden, main inert), uses its own native vertical overflow and overscroll containment, and restores the page position on close or desktop breakpoint. Scrim prevents touch scroll propagation. Right swipe can start in the left 1/3 of visualViewport width (except first 12 CSS px reserved for system gestures), with horizontal direction lock, adaptive 18%-width commit threshold bounded 42–82px, optional quick flick, no invisible overlay, no activation on vertical scroll, form fields, or horizontal filter strip. Uses existing history-based openSide. Desktop sidebar behavior unchanged. Syntax checked; physical touch verification pending.
+
+## v0.4.0 · Modal isolation and shared hero regression
+
+All resource cards including reference-only cards use actual source/destination geometry for forward and reverse proxy animation when both endpoints are visible. When endpoints are offscreen use normal modal close rather than flying to invisible coordinates. Modal scroll is isolated; mobile uses the existing document scroll lock, desktop root overflow lock; focus and background inert restored. Syntax checked; device regression pending.
