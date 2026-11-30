@@ -44,3 +44,7 @@ PDV-only prototype, not registered in FMV. One persistent search SVG button foll
 ## v0.4.3 · GlassMatch exact dock motion + search carrier isolation
 
 Source: study-hub/master/glassmatch/index.html (GlassMatch V4.2). Port the original dock indicator transition 510ms cubic-bezier(.20,1.36,.33,1), original gel-bounce asymmetric radius/blur keyframes; adapt dimensions to five equal-width PDV tabs. Search position belongs to carrier, press feedback to SVG only; no competing transform on the search button. Delay keyboard focus until expanded geometry is ready; platform may require a subsequent tap, which remains available. Interrupted RAF guarded by generation. Not yet registered in FMV. Syntax checked, real device visuals pending.
+
+## v0.4.4 · Search tuning, matching pill track
+
+PDV-only trial. Reference: LunaxyMusic app/src/main/java/com/xingyu/music/ui/SpringMotion.java near-critical damping (.94), and FMV disclosure-cascade.md measured layout + stagger principles. Adaptation, not literal native drawer port. Search button has no enclosing frame or pointer focus box; 440ms down/real height release, 100ms settled hold, 700ms right-anchored field growth with normalized damped response, progressive text then close control. Reverse 1080ms along same geometry. Outer tab track capsule (3px inset), shared inner capsule, original GlassMatch 510ms curve and intermediate asymmetric radius/blur adapted to matching pill endpoints. Geometry monotonicity and syntax checked; actual browser/device effect pending; do not register search component in FMV yet.
