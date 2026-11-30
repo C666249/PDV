@@ -40,3 +40,7 @@ Remove oversized hero heading, introduction, metrics and visible resource-count/
 ## v0.4.2 · Experimental search morph + full-width jelly tabs
 
 PDV-only prototype, not registered in FMV. One persistent search SVG button follows a 760ms two-stage reversible progress path: real layout row height 0→54px and icon sinks, then right-anchored field grows to full width while icon moves to left. Reverse path shrinks field, then lifts icon/row. Mobile user-gesture focus may open native keyboard during motion (platform controlled), desktop focuses on completion. Search is a history layer; cancel restores preceding query, submit retains query/filter. Tab single thumb uses measured geometry, 540ms stretch/squash/overshoot/settle and live retarget. Existing revealed IDs and repository sync retained. JS syntax checked; real browser visual/keyboard testing pending.
+
+## v0.4.3 · GlassMatch exact dock motion + search carrier isolation
+
+Source: study-hub/master/glassmatch/index.html (GlassMatch V4.2). Port the original dock indicator transition 510ms cubic-bezier(.20,1.36,.33,1), original gel-bounce asymmetric radius/blur keyframes; adapt dimensions to five equal-width PDV tabs. Search position belongs to carrier, press feedback to SVG only; no competing transform on the search button. Delay keyboard focus until expanded geometry is ready; platform may require a subsequent tap, which remains available. Interrupted RAF guarded by generation. Not yet registered in FMV. Syntax checked, real device visuals pending.
