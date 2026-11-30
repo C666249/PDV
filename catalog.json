@@ -1,0 +1,208 @@
+[
+  {
+    "id": "R001",
+    "category": "艺术",
+    "title": "3D Skills Report",
+    "source": "It’s Nice That",
+    "description": "3D视觉与调研报告",
+    "url": "https://www.deck.gallery/3d-skills-report-by/",
+    "status": "参考",
+    "note": "三维视觉、研究叙事"
+  },
+  {
+    "id": "R002",
+    "category": "商业",
+    "title": "Impact Report",
+    "source": "Accept & Proceed",
+    "description": "品牌与责任报告",
+    "url": "https://www.deck.gallery/accept-proceed-impact-2022/",
+    "status": "参考",
+    "note": "企业报告、品牌视觉"
+  },
+  {
+    "id": "R003",
+    "category": "商业",
+    "title": "Life Trends 2025",
+    "source": "Accenture Song",
+    "description": "消费趋势与研究叙事",
+    "url": "https://www.deck.gallery/accenture-life-trends-2024/slide/1-life-trends-2025/",
+    "status": "参考",
+    "note": "趋势洞察、章节设计"
+  },
+  {
+    "id": "R004",
+    "category": "产品",
+    "title": "Product Summary 2023",
+    "source": "Apple",
+    "description": "产品展示与信息组件",
+    "url": "https://www.deck.gallery/apple-event-product-summary-2023/",
+    "status": "参考",
+    "note": "产品发布、模块构图"
+  },
+  {
+    "id": "R005",
+    "category": "学术",
+    "title": "Visualize Science",
+    "source": "Harvard Catalyst",
+    "description": "科学研究演示的设计方法",
+    "url": "https://catalyst.harvard.edu/writing-communication-center/visualize-science/slides/",
+    "status": "参考",
+    "note": "研究框架、论点与证据"
+  },
+  {
+    "id": "R006",
+    "category": "平滑",
+    "title": "Consulting with Morph",
+    "source": "Slidesgo",
+    "description": "连续平滑切换示例",
+    "url": "https://slidesgo.com/theme/consulting-with-morph-transition",
+    "status": "原站",
+    "note": "免费版本需保留署名页"
+  },
+  {
+    "id": "T001",
+    "category": "背景",
+    "title": "Haikei",
+    "source": "Haikei",
+    "description": "生成波浪、渐变与几何背景",
+    "url": "https://haikei.app/",
+    "status": "原站",
+    "note": "导出SVG/PNG；再分发前查条款"
+  },
+  {
+    "id": "T002",
+    "category": "插画",
+    "title": "Open Peeps",
+    "source": "Pablo Stanley",
+    "description": "自由组合的手绘人物",
+    "url": "https://openpeeps.com/",
+    "status": "开放",
+    "note": "CC0"
+  },
+  {
+    "id": "T003",
+    "category": "插画",
+    "title": "unDraw",
+    "source": "unDraw",
+    "description": "可换色场景矢量插画",
+    "url": "https://undraw.co/",
+    "status": "原站",
+    "note": "允许设计用途，不复制素材库"
+  },
+  {
+    "id": "T004",
+    "category": "图标",
+    "title": "Lucide",
+    "source": "Lucide contributors",
+    "description": "一致的线性矢量图标",
+    "url": "https://lucide.dev/icons/",
+    "status": "开放",
+    "note": "ISC及部分MIT；保留许可"
+  },
+  {
+    "id": "T005",
+    "category": "图表",
+    "title": "Visual Vocabulary",
+    "source": "Financial Times",
+    "description": "图表选择与数据表达",
+    "url": "https://github.com/Financial-Times/chart-doctor/tree/main/visual-vocabulary",
+    "status": "原站",
+    "note": "有简体中文版；具体文件按许可使用"
+  },
+  {
+    "id": "T006",
+    "category": "艺术",
+    "title": "Open Access Collection",
+    "source": "Art Institute of Chicago",
+    "description": "艺术图片与馆藏",
+    "url": "https://www.artic.edu/collection",
+    "status": "原站",
+    "note": "仅选明确标为公共领域的作品"
+  },
+  {
+    "id": "T007",
+    "category": "平滑",
+    "title": "Morph Tips",
+    "source": "Microsoft",
+    "description": "对象命名与连续页匹配",
+    "url": "https://support.microsoft.com/en-us/powerpoint/morph-transition-tips-and-tricks",
+    "status": "参考",
+    "note": "官方教程"
+  },
+  {
+    "id": "T008",
+    "category": "图表",
+    "title": "Chart Templates",
+    "source": "Financial Times",
+    "description": "图表实现示例",
+    "url": "https://github.com/ft-interactive/visual-vocabulary-templates",
+    "status": "开放",
+    "note": "MIT；保留许可"
+  },
+  {
+    "id": "A001",
+    "category": "背景",
+    "title": "Nocturne",
+    "source": "PDV Original",
+    "description": "深蓝与紫色光晕",
+    "url": "assets/A001.svg",
+    "status": "原创",
+    "note": "PDV v0.1 原创矢量示例；CC0",
+    "download": true
+  },
+  {
+    "id": "A002",
+    "category": "背景",
+    "title": "Paper & Ink",
+    "source": "PDV Original",
+    "description": "暖色纸面与墨绿层叠",
+    "url": "assets/A002.svg",
+    "status": "原创",
+    "note": "PDV v0.1 原创矢量示例；CC0",
+    "download": true
+  },
+  {
+    "id": "A003",
+    "category": "背景",
+    "title": "Contour",
+    "source": "PDV Original",
+    "description": "深绿等高线背景",
+    "url": "assets/A003.svg",
+    "status": "原创",
+    "note": "PDV v0.1 原创矢量示例；CC0",
+    "download": true
+  },
+  {
+    "id": "A004",
+    "category": "装饰",
+    "title": "Orbit",
+    "source": "PDV Original",
+    "description": "透明底轨道组件",
+    "url": "assets/A004.svg",
+    "status": "原创",
+    "note": "PDV v0.1 原创矢量示例；CC0",
+    "download": true
+  },
+  {
+    "id": "A005",
+    "category": "装饰",
+    "title": "Ribbon",
+    "source": "PDV Original",
+    "description": "透明底抽象丝带",
+    "url": "assets/A005.svg",
+    "status": "原创",
+    "note": "PDV v0.1 原创矢量示例；CC0",
+    "download": true
+  },
+  {
+    "id": "A006",
+    "category": "背景",
+    "title": "Grid / Blueprint",
+    "source": "PDV Original",
+    "description": "深蓝技术网格",
+    "url": "assets/A006.svg",
+    "status": "原创",
+    "note": "PDV v0.1 原创矢量示例；CC0",
+    "download": true
+  }
+]
