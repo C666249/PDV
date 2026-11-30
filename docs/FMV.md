@@ -16,3 +16,7 @@ Reduced Motion supported. New Web adaptation; real-device frame-rate/visual QA n
 - Responsive sidebar: one state, hamburger / internal close / scrim / Escape / Back; desktop grid collapse, mobile drawer with inverse transition. No pointer interception when closed.
 - FMV-WEB-REVEAL-ONCE-001: IntersectionObserver checks actual viewport minus sticky header; threshold 10%, batch stagger capped 126ms; stable resource ID seen set, keyed card reconciliation. No replay for favorites, search, filtering or resize; offscreen nodes wait. Reduced motion and no-observer fallback remain usable.
 - JS syntax checked; real browser interaction/device matrix still pending.
+
+## v0.3.2 · Portfolio-style lower-third reveal
+
+Reference behavior: Lily portfolio V3 motion.js, inspected actual source. PDV uses independent card targets, visualViewport geometry, actual overlap threshold min(16% card, 10% viewport, 64px), bottom-third spatial catch-up (not a clipping mask), opacity 0→1 and vertical translate 36px mobile / 54px desktop, 1120/1200ms; stagger 110/145ms, cap 290ms, cubic-bezier(.21,.74,.25,1). Stable IDs retain one-shot behavior (unlike portfolio V3 rearm-on-exit). Fast scroll settles cards at inner edge of lower third; slow scroll/rest uses time-based easing. Pending offscreen animation cancels; reduced motion immediate. Actual device visual validation pending.
