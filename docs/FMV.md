@@ -48,3 +48,7 @@ Source: study-hub/master/glassmatch/index.html (GlassMatch V4.2). Port the origi
 ## v0.4.4 · Search tuning, matching pill track
 
 PDV-only trial. Reference: LunaxyMusic app/src/main/java/com/xingyu/music/ui/SpringMotion.java near-critical damping (.94), and FMV disclosure-cascade.md measured layout + stagger principles. Adaptation, not literal native drawer port. Search button has no enclosing frame or pointer focus box; 440ms down/real height release, 100ms settled hold, 700ms right-anchored field growth with normalized damped response, progressive text then close control. Reverse 1080ms along same geometry. Outer tab track capsule (3px inset), shared inner capsule, original GlassMatch 510ms curve and intermediate asymmetric radius/blur adapted to matching pill endpoints. Geometry monotonicity and syntax checked; actual browser/device effect pending; do not register search component in FMV yet.
+
+## v0.4.5 · Timing-only refinement
+
+Search sink stays 440ms; settled hold shortened 100→30ms; horizontal growth stays 700ms; total opening 1240→1170ms. Reverse remains 1080ms. GlassMatch-inspired tab translation, width and gel animation all extended 510→760ms without changing easing, geometry or keyframes. No changes to FMV repository; search remains a PDV experiment. JavaScript syntax checked, actual visual timing pending device review.
