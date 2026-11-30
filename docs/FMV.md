@@ -32,3 +32,7 @@ Mobile drawer locks the background document at its saved scroll offset (fixed bo
 ## v0.4.0 · Modal isolation and shared hero regression
 
 All resource cards including reference-only cards use actual source/destination geometry for forward and reverse proxy animation when both endpoints are visible. When endpoints are offscreen use normal modal close rather than flying to invisible coordinates. Modal scroll is isolated; mobile uses the existing document scroll lock, desktop root overflow lock; focus and background inert restored. Syntax checked; device regression pending.
+
+## v0.4.1 · Content-first + visible scroll reveal regression
+
+Remove oversized hero heading, introduction, metrics and visible resource-count/sync strip from library; keep one eyebrow, search, tabs and actual cards. Status remains accessible, not a visual block. Hide redundant footer in browsing surface. Lower-third scroll profile applies even to first-screen cards inside the band; stronger opacity contrast and viewport-scaled vertical travel, stagger normalized to full opacity at band end. Re-arm after real upward scrolling fully past a previously seen card (48px hysteresis); not during sync, filter or overlay closure. At document end settle visible spatial reveals to keep final cards usable. Identical auto-sync catalog does not re-render. Formula/JS syntax checked; actual browser visual regression pending.
