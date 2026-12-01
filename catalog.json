@@ -742,5 +742,84 @@
     "license": "仅自制示意和分析；原模板授权未知",
     "usage": "独立调用该版式，先阅读 README 对应 ID；用合法素材与真实数据替换示意图。",
     "intake_mode": "single-page-study"
+  },
+  {
+    "id": "S-IP001",
+    "module": "layout",
+    "category": "整套模板学习·古典东方",
+    "title": "米棕古典东方 · 19页设计知识",
+    "source": "用户上传PPTX；PDV 自制结构示意",
+    "source_url": "",
+    "url": "layouts/studies/ink-paper/README.md",
+    "preview": "layouts/studies/ink-paper/overview.svg",
+    "description": "19页原生XML解析，15种独立构图、材质、透明叠层、字体与首尾呼应；按内容迁移，不套模板。",
+    "note": "原始素材授权未知，不公开上传。README 中 IP01–IP15 有实际坐标与迁移建议；预览为原创结构示意，非原始PPT渲染。默认 design-synthesis，明确套模板才直接复刻。",
+    "status": "整套PPTX解析·结构示意",
+    "download": false,
+    "license": "仅自制示意和分析；原模板授权未知",
+    "usage": "先读README，按IP01–IP15选择思路，与其他PDV知识组合后重新设计。",
+    "intake_mode": "template-study",
+    "patterns": [
+      {
+        "id": "IP01",
+        "title": "首尾呼应"
+      },
+      {
+        "id": "IP02",
+        "title": "竖列目录"
+      },
+      {
+        "id": "IP03",
+        "title": "章节巨字"
+      },
+      {
+        "id": "IP04",
+        "title": "主图＋双说明"
+      },
+      {
+        "id": "IP05",
+        "title": "双竖文＋主图"
+      },
+      {
+        "id": "IP06",
+        "title": "三小图＋主次框"
+      },
+      {
+        "id": "IP07",
+        "title": "对称双列"
+      },
+      {
+        "id": "IP08",
+        "title": "阶梯递进"
+      },
+      {
+        "id": "IP09",
+        "title": "三行步骤"
+      },
+      {
+        "id": "IP10",
+        "title": "三列圆图"
+      },
+      {
+        "id": "IP11",
+        "title": "错位图文"
+      },
+      {
+        "id": "IP12",
+        "title": "主图＋双卡"
+      },
+      {
+        "id": "IP13",
+        "title": "中心＋四维"
+      },
+      {
+        "id": "IP14",
+        "title": "左图＋三结论"
+      },
+      {
+        "id": "IP15",
+        "title": "四象限"
+      }
+    ]
   }
 ]
