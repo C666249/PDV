@@ -20,3 +20,7 @@
 - L008 · 双栏图文·复合数据分析
 
 [商务蓝·几何切面详细拆解](../../layouts/studies/blue-geometry/README.md)。三页分别独立调用；预览为自制结构示意，非原图。整套模板与精准单页两种收录协议见 [AGENTS.md](../../AGENTS.md)。
+
+## 整套模板学习
+
+- S-IP001 · [米棕古典东方：19页/15种构图](../../layouts/studies/ink-paper/README.md)，按 IP01–IP15 检索，默认知识迁移而非套模板。
